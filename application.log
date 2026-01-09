@@ -1,0 +1,15 @@
+[2025-01-09 10:15:23] INFO: Application started successfully
+[2025-01-09 10:15:24] INFO: Database connection established
+[2025-01-09 10:16:01] ERROR: NullPointerException in UserService.getUser()
+[2025-01-09 10:16:45] WARN: Slow query detected: 2.5s
+[2025-01-09 10:17:12] ERROR: Connection timeout to external API
+[2025-01-09 10:18:33] INFO: User login successful: user123
+[2025-01-09 10:19:01] ERROR: NullPointerException in OrderService.processOrder()
+[2025-01-09 10:20:15] ERROR: Connection timeout to payment gateway
+[2025-01-09 10:21:40] FATAL: OutOfMemoryError: Java heap space
+[2025-01-09 10:22:05] ERROR: NullPointerException in ProductService.getDetails()
+[2025-01-09 10:23:11] WARN: Cache miss rate: 45%
+[2025-01-09 10:24:30] INFO: Batch job completed: 1500 records processed
+[2025-01-09 10:25:15] ERROR: SQLException: Duplicate entry for key 'PRIMARY'
+[2025-01-09 10:26:02] ERROR: Connection refused to database server
+[2025-01-09 10:27:33] INFO: Application shutdown initiated
